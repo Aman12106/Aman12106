@@ -87,8 +87,8 @@ I’m currently seeking an entry-level software or web developer opportunity whe
 ## 📊 GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Aman12106&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="Aman's GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aman12106&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages on Aman's GitHub" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Aman12106&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="Aman's GitHub statistics" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs?username=Aman12106&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages on Aman's GitHub" />
 </p>
 
 <p align="center">
